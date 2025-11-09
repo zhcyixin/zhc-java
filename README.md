@@ -24,5 +24,13 @@
 ##### 添加Spring Swagger + Mybatis开发CRUD使用示例
 ##### 添加Spring Jackson API操作json使用示例
 ##### 添加Spring MongoDB 集成及基本操作使用示例
+##### 添加文件处理完整示例（Excel、CSV、PDF、压缩解压）
+- **Excel处理**: EasyExcel vs Apache POI 性能对比
+  - EasyExcel: 高性能、低内存占用，适合大数据量场景
+  - Apache POI: 功能丰富，支持复杂格式处理
+- **CSV处理**: 使用Apache Commons CSV进行CSV文件读写
+- **PDF生成**: 使用iText生成PDF报表，支持中文
+- **文件压缩解压**: 使用Apache Commons Compress进行ZIP文件压缩和解压
+- **完整测试用例**: 包含9个测试场景，涵盖各种文件处理操作
 
 #### 欢迎小伙伴们一起学习，如果对您有帮助记得给个stars
